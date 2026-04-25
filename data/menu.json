@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "items": [
+        { "id": "esp-01", "name": "Espresso", "price": 179, "description": "Rich and bold single shot of espresso.", "image": "/images/coffee-1.png" },
+        { "id": "cap-01", "name": "Cappuccino", "price": 238, "description": "Classic espresso with steamed milk and a deep layer of foam.", "image": "/images/coffee-1.png" },
+        { "id": "moc-01", "name": "Café Mocha", "price": 258, "description": "Espresso mixed with mocha sauce and steamed milk.", "image": "/images/coffee-1.png" },
+        { "id": "lat-vanilla", "name": "Vanilla Latte", "price": 249, "description": "Espresso, steamed milk, and vanilla syrup.", "image": "/images/coffee-1.png" },
+        { "id": "lat-hazelnut", "name": "Hazelnut Latte", "price": 249, "description": "Espresso, steamed milk, and hazelnut syrup.", "image": "/images/coffee-1.png" },
+        { "id": "lat-irish", "name": "Irish Latte", "price": 259, "description": "Espresso, steamed milk, and Irish cream syrup.", "image": "/images/coffee-1.png" },
+        { "id": "lat-caramel", "name": "Caramel Latte", "price": 249, "description": "Espresso, steamed milk, and caramel syrup.", "image": "/images/coffee-1.png" },
+        { "id": "ame-01", "name": "Americano", "price": 219, "description": "Espresso shots topped with hot water.", "image": "/images/coffee-1.png" },
+        { "id": "miel-01", "name": "Café Con Miel", "price": 249, "description": "Espresso with honey, cinnamon, and steamed milk.", "image": "/images/coffee-1.png" },
+        { "id": "hot-choc", "name": "Hotpsy Chocolate", "price": 269, "description": "Our signature rich hot chocolate.", "image": "/images/coffee-1.png" }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "items": [
+        { "id": "frie-cls", "name": "Classic Fries", "price": 149, "description": "Golden crispy potato fries.", "image": "/images/food-1.png" },
+        { "id": "frie-peri", "name": "Peri Peri Fries", "price": 169, "description": "Crispy fries tossed in spicy peri peri seasoning.", "image": "/images/food-1.png" },
+        { "id": "piz-mar", "name": "Margherita Pizza", "price": 299, "description": "Classic pizza with tomato sauce, mozzarella, and basil.", "image": "/images/food-1.png" },
+        { "id": "piz-cot", "name": "Cottage Cheese Pizza", "price": 349, "description": "Pizza topped with marinated cottage cheese chunks.", "image": "/images/food-1.png" },
+        { "id": "pas-alf", "name": "Alfredo Pasta", "price": 289, "description": "Creamy white sauce pasta.", "image": "/images/food-1.png" },
+        { "id": "pas-agl", "name": "Aglio Olio Pasta", "price": 279, "description": "Classic pasta with garlic, olive oil, and chilli flakes.", "image": "/images/food-1.png" },
+        { "id": "pas-pink", "name": "Pink Sauce Pasta", "price": 299, "description": "Pasta in a mix of creamy tomato and white sauce.", "image": "/images/food-1.png" },
+        { "id": "hum-cls", "name": "Classic Hummus with Pita", "price": 229, "description": "Smooth hummus served with warm pita bread.", "image": "/images/food-1.png" }
+      ]
+    }
+  ],
+  "offers": [
+    { "id": "off-01", "title": "Flat 10% OFF", "description": "Pre-book your table now.", "code": "PREBOOK10" },
+    { "id": "off-02", "title": "₹250 OFF", "description": "On your next visit.", "code": "NEXTVISIT" },
+    { "id": "off-03", "title": "25% OFF", "description": "Exclusive bank offer.", "code": "BANK25" },
+    { "id": "off-04", "title": "Surprise", "description": "Scratch card on bills above ₹1000.", "code": "" }
+  ]
+}
